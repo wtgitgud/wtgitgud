@@ -2,7 +2,7 @@
 # Cybersecurity Labs Portfolio
 
 Bachelor of Cyber Security and Behaviour : Western Sydney University (Expected Nov 2026)
-Lab environment: 4-VM Wazuh stack (Kali attacker, Ubuntu listener with Zeek + Suricata, Windows 10, Wazuh Server) on VMware Workstation, subnet 192.168.239.0/24.
+Lab environment: 4-VM Wazuh stack (Kali attacker, Ubuntu listener with Zeek + Suricata, Windows 10, Wazuh Server) on VMware Workstation
 
 ---
 
